@@ -8,18 +8,6 @@ I'm a passionate and dedicated developer specializing in *React Native*. I love 
 - *Frameworks/Libraries*: React Native, Redux, React Navigation
 - *Tools*: Git, GitHub, VS Code, Xcode, Android Studio
 
-## 📱 React Native Projects
-
-Here are some of the projects I've worked on using React Native:
-
-1. Mobile App for a telecom company - Super App.
-
-2. Mobile App for HR management
-
-3. Mobile App for Inventory Management
-
-4. Mobile App social media for a people intesrested in sports.
-
 ## 📚 What I'm Learning
 
 I'm currently learning more about *GraphQL* and *Machine learning & LLM's* to enhance my skills in managing data in React Native applications.

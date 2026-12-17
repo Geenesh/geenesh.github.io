@@ -1,0 +1,16 @@
+# Geenesh S
+
+> React Native and full-stack developer with six years of experience. Builds cross-platform mobile apps for iOS and Android, the Node.js and NestJS APIs behind them, and the Docker and CI/CD pipelines that ship them. Available for freelance work.
+
+- Site: https://geenesh.github.io/
+- Current role: developer at Squapl Technologies
+- Mobile: React Native, TypeScript, Redux, React Navigation
+- Backend: Node.js, NestJS, Express, MongoDB, GraphQL
+- Delivery: Docker, AWS, Jenkins, CI/CD
+
+## Contact
+
+- Email: geenesh99@gmail.com
+- LinkedIn: https://www.linkedin.com/in/geenesh-s-812825228
+- GitHub: https://github.com/Geenesh
+- Upwork: https://www.upwork.com/freelancers/~0139519a2c11b8967b
