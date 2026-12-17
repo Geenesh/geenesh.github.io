@@ -1,12 +1,24 @@
 # Geenesh S
 
-> React Native and full-stack developer with six years of experience. Builds cross-platform mobile apps for iOS and Android, the Node.js and NestJS APIs behind them, and the Docker and CI/CD pipelines that ship them. Available for freelance work.
+> Full-stack developer and DevOps engineer (team lead) with six years of experience, based in Bangalore, India. Builds web and mobile products end to end with React, React Native, Node.js, FastAPI and AWS. Available for freelance work.
 
 - Site: https://geenesh.github.io/
-- Current role: developer at Squapl Technologies
-- Mobile: React Native, TypeScript, Redux, React Navigation
-- Backend: Node.js, NestJS, Express, MongoDB, GraphQL
-- Delivery: Docker, AWS, Jenkins, CI/CD
+- Projects: https://geenesh.github.io/projects.html
+- Current role: full-stack developer and DevOps engineer (team lead), Squapl Technologies, since December 2020
+- Education: BE Mechanical Engineering, Anna University, 2020
+- Skills: TypeScript, JavaScript, Python, React, React Native, Angular, Next.js, Node.js, NestJS, Express, FastAPI, PostgreSQL, MySQL, MongoDB, Docker, Kubernetes, Terraform, Jenkins, AWS, Azure, Prometheus, Grafana, CI/CD, REST APIs, WebSockets
+
+## Selected work
+
+- Health263 (Healthcare · Zimbabwe): A real-time medical claims platform with biometric verification and switching that routes transactions between healthcare providers. I built features and REST APIs for claims processing and secure data exchange between provider systems. Stack: React, Node.js, PostgreSQL, AWS.
+- ClarityCare (Healthcare AI): An ambient assistant for obstetric ultrasound. I built the FastAPI back end that streams a doctor's dictation over WebSockets, transcribes it live and returns structured measurements to an iPad app. Stack: Python, FastAPI, WebSockets, AWS Transcribe Medical, Comprehend Medical.
+- EcoCash (Mobile money · Zimbabwe): Wallet, transfer and bill-payment flows for the country's largest mobile-money service, where every transaction is authenticated, checked and logged. Stack: React, Node.js, PostgreSQL.
+- Kridas (Sports management): Tournament sign-ups, live scoring, venue booking and a points-based rewards engine across 54+ sports, with separate access for players, organisers and venues. Stack: React Native, Next.js, TypeScript, AWS.
+- Rentablez (Rental SaaS): Cloud rental management for equipment and vehicle businesses: inventory, bookings and invoicing on web and mobile, with Stripe, PayPal and Square payments. Stack: React, TypeScript, NestJS, React Native, PostgreSQL, AWS.
+- Zaapi (Social commerce): One real-time inbox for WhatsApp, Instagram, Facebook, TikTok Shop, Shopify and email, with OAuth integrations kept in sync through webhooks. Stack: React Native, TypeScript, Node.js.
+- USHJA (Sports body · USA): Member accounts, horse registration and live competition standings for the US Hunter Jumper Association. Stack: React, Node.js, PostgreSQL.
+- NammaKutira (Housing · Bangalore): A no-brokerage rental marketplace that connects property owners and tenants directly, with listings, search and role-based access. Stack: Angular, .NET, PostgreSQL.
+- Also delivered: Scenepaper (film production management).
 
 ## Contact
 
